@@ -25,10 +25,10 @@ steps:
 - script: dotnet restore $(solution)
   displayName: 'Restore Solution'
 
-- script: dotnet build $(solution) --configuration(buildConfiguration)
+- script: dotnet build $(solution) --configuration $(buildConfiguration)
   displayName: 'Build Solution'
 
-- script: dotnet test $(solution) --configuration(buildConfiguration) --no build --collect "Xplat Code Coverage"
+- script: dotnet test $(solution) --configuration $(buildConfiguration) --no build --collect "Xplat Code Coverage"
   displayName: 'Test Solution'
 - task: Docker@2
   inputs:
