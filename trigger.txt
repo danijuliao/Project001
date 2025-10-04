@@ -1,0 +1,1 @@
+echo "Força execução da pipeline em 04/10/2025" > trigger.txt
