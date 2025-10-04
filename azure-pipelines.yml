@@ -22,11 +22,6 @@ steps:
     packageType: 'sdk'
     version: '8.x'
 
-- task: DotNetCoreCLI@2
-  inputs:
-    command: 'publish'
-    projects: '**/Project001.csproj'
-
 - script: dotnet restore $(solution)
   displayName: 'Restore Solution'
 
