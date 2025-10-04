@@ -10,7 +10,7 @@ pool:
   name: default
 
 variables:
-  solution: 'Project001/Project001-API.sln'
+  solution: 'Project001-API.sln'
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
   
