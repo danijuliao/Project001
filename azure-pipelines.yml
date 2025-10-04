@@ -4,10 +4,10 @@
 # https://aka.ms/yaml
 
 trigger:
-- main
+- master
 
 pool:
-  vmImage: ubuntu-latest
+  name: deafult
 
 variables:
   solution: '*.sln'
@@ -29,6 +29,6 @@ steps:
   displayName: 'Build Solution'
 
 - script: dotnet test $(solution) --configuration(buildConfiguration) --no build --collect "Xplat Code"
-  displayName: 'Build Solution'
+  displayName: 'Test Solution'
 
   
