@@ -22,6 +22,11 @@ steps:
     packageType: 'sdk'
     version: '8.x'
 
+- task: DotNetCoreCLI@2
+  inputs:
+    command: 'publish'
+    projects: '**/Project001.csproj'
+
 - script: dotnet restore $(solution)
   displayName: 'Restore Solution'
 
@@ -33,6 +38,6 @@ steps:
 - task: Docker@2
   inputs:
     containerRegistry: 'acrapidaniproject001'
-    repository: 'API-DOC'
+    repository: 'teste'
     command: 'buildAndPush'
     Dockerfile: 'Project001-API/Dockerfile'
